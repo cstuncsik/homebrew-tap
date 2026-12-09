@@ -12,19 +12,19 @@ class Kommand0 < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/cstuncsik/kommand0/releases/download/v0.33.2/kommand0-v0.33.2-macos-universal.tar.gz"
-      sha256 "036b7e90d71e3e8fd480a0119897570ca681b59c62c5bee40df703ccb019e3a0"
+      url "https://github.com/cstuncsik/kommand0/releases/download/v0.33.3/kommand0-v0.33.3-macos-universal.tar.gz"
+      sha256 "e7eb44882678ac83c825fd4bc54d9085abacc8dcc0ee3c2800f11a2536f22dd5"
     end
     on_intel do
-      url "https://github.com/cstuncsik/kommand0/releases/download/v0.33.2/kommand0-v0.33.2-macos-universal.tar.gz"
-      sha256 "036b7e90d71e3e8fd480a0119897570ca681b59c62c5bee40df703ccb019e3a0"
+      url "https://github.com/cstuncsik/kommand0/releases/download/v0.33.3/kommand0-v0.33.3-macos-universal.tar.gz"
+      sha256 "e7eb44882678ac83c825fd4bc54d9085abacc8dcc0ee3c2800f11a2536f22dd5"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/cstuncsik/kommand0/releases/download/v0.33.2/kommand0-v0.33.2-linux-x86_64.tar.gz"
-      sha256 "30f4ba92a9771da3c3aeb8f61e30806d8e8f1f653b04100e4e6de7062df3851f"
+      url "https://github.com/cstuncsik/kommand0/releases/download/v0.33.3/kommand0-v0.33.3-linux-x86_64.tar.gz"
+      sha256 "11a9cbcf8f97458a03c88bac9debe9dadeaeeb14528909572de682100c1aa3fa"
     end
   end
 
